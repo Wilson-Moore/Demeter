@@ -2,7 +2,7 @@ import random,shutil,sys
 from pathlib import Path
 
 src,out=Path(sys.argv[1]),Path(sys.argv[2])
-COUNTS={"nymph": (30,8,12),"nymph": (30,7,13)}
+COUNTS={"nymph": (30,8,12),"adult": (30,7,13)}
 FOLDERS={"nymph": "Nymph","adult": "Adult"}
 txt={p.stem: p for p in (src/"Annotations").rglob("*.txt")}
 

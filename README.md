@@ -44,7 +44,7 @@ Test comes from `test.txt`. Val is about 15% of each class's boxes from `trainva
 
 **2. Add Nezara** (once, after step 1)
 
-    uv run src/demeter/utils/add_nezara.py Nezara_Viridula dataset
+    uv run src/demeter/utils/add_nezara.py data/Nezara_Viridula dataset
 
 60 / 15 / 25 photos (seed 42), balanced between adults and nymphs. The class is set to 6. The assignment is saved in `dataset/nezara_parts.csv`.
 

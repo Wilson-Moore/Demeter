@@ -1,0 +1,12 @@
+path: dataset
+train: train.txt
+val: val.txt
+test: test.txt
+names:
+  0: Cicadellidae
+  1: black cutworm
+  2: cabbage army worm
+  3: grub
+  4: Adristyrannus
+  5: Icerya purchasi
+  6: Nezara viridula

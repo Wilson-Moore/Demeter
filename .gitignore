@@ -12,3 +12,7 @@ wheels/
 # Data
 data/
 dataset/
+
+# Models and Runs data
+models/
+runs/
